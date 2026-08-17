@@ -20,6 +20,8 @@
         background_opacity = 0.0;
         margin_edge = 0;
         margin_ends = 0;
+        shadow = false;
+        capsule_thickness = 1;
       };
 
       control_center.calendar.show_events_card = false;
