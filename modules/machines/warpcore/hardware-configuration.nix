@@ -8,6 +8,20 @@
   boot.kernelModules = [ "kvm-intel" ];
   boot.extraModulePackages = [ ];
 
+  #############################################################
+  # Extra config added to catch the suspend/reboot hang
+  boot.kernelParams = [
+    "no_console_suspend"
+    "pm_debug_messages"
+    "nowatchdog"
+    # convert a silent hang into a recorded panic:
+    "nmi_watchdog=1"
+    "panic_on_hardlockup=1"
+    "printk.devkmsg=on"
+  ];
+  boot.crashDump.enable = false;   # pstore is enough; kdump is heavier
+  #############################################################
+
   fileSystems."/" =
     { device = "/dev/disk/by-uuid/59cb076e-555b-4d09-a94a-3993faa6823b";
       fsType = "ext4";
