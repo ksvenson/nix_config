@@ -1,7 +1,5 @@
 { config, inputs, ... }: {
   imports = [ inputs.noctalia.homeModules.default ];
-  
-  home.file.".config/noctalia/palettes/custom_oxocarbon.json".source = ./Oxocarbon.json;
 
   programs.noctalia = {
     enable = true;
@@ -42,8 +40,8 @@
       };
       
       theme = {
-        source = "custom";
-        custom_palette = "custom_oxocarbon";
+        source = "community";
+        custom_palette = "Oxocarbon";
         mode = "dark";
       };
 

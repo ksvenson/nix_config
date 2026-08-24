@@ -1,0 +1,18 @@
+{
+  "primary": "#33b1ff",
+  "on_primary": "#161616",
+  "secondary": "#42be65",
+  "on_secondary": "#161616",
+  "tertiary": "#be95ff",
+  "on_tertiary": "#161616",
+  "error": "#ee5396",
+  "on_error": "#161616",
+  "surface": "#161616",
+  "on_surface": "#f2f4f8",
+  "surface_variant": "#262626",
+  "on_surface_variant": "#dde1e6",
+  "outline": "#525252",
+  "shadow": "#000000",
+  "hover": "#78a9ff",
+  "on_hover": "#161616"
+}
