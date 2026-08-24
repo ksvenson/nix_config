@@ -14,7 +14,10 @@
         inherit machine;
       };
       modules = [
-        (inputs.import-tree "${self}/modules/users/${user.name}")
+        (inputs.import-tree [
+          "${self}/modules/users/${user.name}/common"
+          "${self}/modules/users/${user.name}/${machine.hostName}"
+        ])
       ];
     };
 
