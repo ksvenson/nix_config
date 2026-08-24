@@ -5,9 +5,15 @@
     description = "niri kdl config";
   };
 
-  config.xdg.configFile."niri/config.kdl".text = config.niri.config;
-
   config.home.packages = with pkgs; [
     xwayland-satellite
   ];
+
+  config.xdg.configFile."niri/config.kdl".source = pkgs.writeTextFile {
+    name = "niri-config.kdl";
+    text = config.niri.config;
+    checkPhase = ''
+      ${pkgs.niri}/bin/niri validate --config "$out"
+    '';
+  };
 }
